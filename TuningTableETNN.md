@@ -29,7 +29,7 @@ public init(_ nn: MIDINoteNumber = 60, _ pb: Int = 16_384 / 2)
 
 ### `nn`
 
-MIDI Note Nubmer
+MIDI Note Number
 
 ``` swift
 public var nn: MIDINoteNumber = 60
