@@ -17,7 +17,7 @@ public class TuningTableETNN: NSObject
 Initial tuning table with note number and pitch Bend
 
 ``` swift
-public init(_ nn: MIDINoteNumber = 60, _ pb: Int = 16_384 / 2) 
+public init(_ nn: MIDINoteNumber = 60, _ pb: Int = 16384 / 2) 
 ```
 
 #### Parameters
@@ -40,5 +40,5 @@ public var nn: MIDINoteNumber = 60
 Pitch Bend
 
 ``` swift
-public var pitchBend: Int = 16_384 / 2
+public var pitchBend: Int = 16384 / 2
 ```
